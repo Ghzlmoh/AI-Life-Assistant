@@ -1,17 +1,9 @@
-# T2 - Initial Business Plan
+تمرین دوم: طرح کسب‌وکار
 
-This section presents the initial business plan for AI Life Assistant.
+در این بخش، طرح کسب‌وکار استارتاپ «دستیار هوشمند زندگی» ارائه می‌شود.
 
-## Contents
-- Executive Summary
-- Problem and Solution
-- Target Market
-- Competitor Analysis
-- Business Model
-- Marketing Strategy
-- Implementation Plan
-- Financial Assumptions
-- Risks and Challenges
-- Key Performance Indicators (KPIs)
+این طرح شامل معرفی بازار هدف، بررسی رقبا، مدل درآمدی، راهبرد بازاریابی، برنامه اجرایی و ریسک‌های احتمالی است.
 
-The purpose of this business plan is to evaluate the business potential and practical implementation of the AI Life Assistant idea.
+هدف این بخش بررسی امکان تبدیل ایده اولیه به یک کسب‌وکار قابل اجراست.
+
+برای مطالعه جزئیات، فایل "Business_Plan.md" را باز کنید.
